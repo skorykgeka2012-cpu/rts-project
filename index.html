@@ -1,0 +1,155 @@
+    <head>
+        <meta charset="UTF-8">
+        <title>Мой сайт</title>
+
+        
+        <link rel="stylesheet" href="style.css">
+
+        <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    </head>
+<body>
+  
+    
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    
+    <header>
+    <section class="header-block">
+        <nav>
+            <p class="logo">MARS</p>
+            <div class="links">
+                <a href="" class="link">Тарифы</a>
+                <a href="" class="link">Фотогалерея</a>
+                <a href="" class="link">Задать вопрос</a>
+            </div>
+            <a href="" class="btn">Забронировать</a>
+        </nav>
+    </section>
+    </header>
+
+<h1 class="title">На <b>Марсе</b> классно</h1>
+
+<header>
+    <section class="header-block">
+        ...
+    </section>
+
+    <section class="header-block">
+        <form class="dateForm">
+            <h2 class="form-title">
+                Выбери дату и забронируй <b>путешествие</b>
+            </h2>
+
+            <input type="date" placeholder="Дата" />
+            <input type="text" placeholder="Имя" />
+            <input type="tel" placeholder="Телефон" />
+
+            <a href="" class="btn">Найти тур</a>
+        </form>
+    </section>
+</header>
+
+<header>
+    <img class="planet" src="photo5.png" alt="">
+</header>
+
+
+<footer>
+  <div class="video-block">
+    <video class="video" src="img/racket.mp4" autoplay loop muted></video>
+  </div>
+</footer>
+
+
+
+<div class="questions-block">
+  <h1 class="questions-title">Остались вопросы?</h1>
+  
+  <form class="form2">
+    <h2 class="form-subtitle">
+      Напиши нам и мы сможем подобрать оптимальные условия поездки
+    </h2>
+    
+    <input type="text" placeholder="Имя" />
+    <input type="tel" placeholder="Телефон" />
+    
+    <a href="" class="btn">Полетели</a>
+  </form>
+</div>
+
+
+<section class="tariffs">
+   <h1 class="block-title">Тарифы</h1>
+   <div class="tariffs-block">
+       <div class="tariff">
+           <h3>Эконом</h3>
+           <p>Для тех, кому важнее <br> <b>куда</b></p>
+           <p>Вы полетите на многоместном шаттле</p>
+           <h3>XXX $</h3>
+           <img class="half-circle" src="img/half-circl.png">
+       </div>
+       <div class="tariff">
+           <h3>Бизнес</h3>
+           <p>Для тех, кому важен <br> <b>комфорт</b></p>
+           <p>Шаттл рассчитан на 10 человек</p>
+           <h3>YYY $</h3>
+           <img class="half-circle" src="img/half-circl.png">
+       </div>
+       <div class="tariff">
+           <h3>VIP</h3>
+           <p>Для тех, кому важно <br> <b>уединение</b></p>
+           <p>Приватный шаттл, где только вы и космос</p>
+           <h3>ZZZ $</h3>
+           <img class="half-circle" src="img/half-circl.png">
+       </div>
+   </div>
+</section>
+
+<div class="photogallery" id="photogallery">
+  <h1 class="block-title">Фотогалерея</h1>
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="photo1.jpg"></div>
+      <div class="swiper-slide"><img src="photo2.jpg"></div>
+      <div class="swiper-slide"><img src="photo3.jpg"></div>
+      <div class="swiper-slide"><img src="photo4.jpg"></div>
+      <div class="swiper-slide"><img src="photo7.jpg"></div>
+      <div class="swiper-slide"><img src="photo6.jpg"></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+</div>
+
+
+<p class="subtitle">
+    Присоединяйся к команде
+    или собирай свою <br>
+    и отправляйся в лагерь
+    на Красную планету
+</p>
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 3,
+    spaceBetween: 30,
+    freeMode: true,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+  });
+
+
+
+</script>
+
+
+</body>
+
+<a href="" class="btn" onclick="confirm()">Найти тур</a>
+
+<!-- перед закрывающим тегом body –->
